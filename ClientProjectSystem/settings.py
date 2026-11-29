@@ -60,7 +60,7 @@ MIDDLEWARE = [
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://warehouse-pe51.onrender.com/"
+    "https://warehouse-pe51.onrender.com"
 
 ]
 ROOT_URLCONF = 'ClientProjectSystem.urls'
