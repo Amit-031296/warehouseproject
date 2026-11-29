@@ -37,7 +37,6 @@ class WarehouseViewSet(ViewSet):
     def list(self, request, *args, **kwargs):
         """GET /api/warehouse/ - Full floor status and occupancy summary."""
         slots = StorageSlot.objects.all()
-        print("request ->",request.data, args, kwargs)
         occupied_count = sum(1 for s in slots if s.is_occupied)
         return Response({
             "transfer_point": {"location": "A1", "status": "TRANSIENT_READY"},

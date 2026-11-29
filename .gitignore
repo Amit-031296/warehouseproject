@@ -3,3 +3,7 @@ venv/
 .venv/
 env/
 .env/
+env1/
+.env1/
+env2/
+.env2/
