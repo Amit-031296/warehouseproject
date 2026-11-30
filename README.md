@@ -77,8 +77,7 @@ python manage.py runserver
 | Method | Endpoint | Access | Description |
 | :--- | :--- | :--- | :--- |
 | `POST` | `/api//login` | Public | Authenticate with `username` and `password`; return `user` (`id`, `username`, `role`) |
-| `POST` | `/api/logout/` | Logout `user` |
-
+| `POST` | `/api/logout/` | Authenticated | Logout `user` |
 | `GET` | `/api/warehouse/` | Auditor, Technician, Admin | Fetch 5×5 slots and occupancy counts |
 | `POST` | `/api/warehouse/load/` | Technician, Admin | Load pallet from `A1` into a target or nearest empty slot |
 | `POST` | `/api/warehouse/unload/` | Technician, Admin | Unload pallet from slot or pallet ID back to `A1` |
